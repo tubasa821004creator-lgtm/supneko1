@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>スプネコちゃん | 公式サイト</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<a class="logo" href="#home">🐱 スプネコちゃん</a>
+<button id="menu">☰</button>
+<nav id="nav">
+<a href="#home">🏠 ホーム</a><a href="#profile">👤 プロフィール</a><a href="#sns">🔗 SNS</a><a href="#game">🎮 ゲーム</a><a href="#book">📖 図鑑</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<div>
+<div class="cat">🐱</div>
+<p>WELCOME TO THE OFFICIAL WEBSITE</p>
+<h1>スプネコちゃん</h1>
+<h3>YouTube・X・TikTok・Discordで活動中！</h3>
+<div class="buttons">
+<a class="btn yt" href="https://www.youtube.com/@supuneko1" target="_blank">📺 メイン</a>
+<a class="btn sub" href="https://www.youtube.com/channel/UCZXePAmMg0QTEzxi6BVQQiw" target="_blank">🎬 サブ</a>
+<a class="btn x" href="https://x.com/supunekotyan" target="_blank">𝕏 X</a>
+<a class="btn tt" href="https://www.tiktok.com/@supuneko01" target="_blank">🎵 TikTok</a>
+<a class="btn dc" href="https://discord.com/invite/3VG2eKqQCF" target="_blank">💬 Discord</a>
+<a class="btn ms" href="https://marshmallow-qa.com/1fpdaav1rkhsvku" target="_blank">🍬 マシュマロ</a>
+<a class="btn play" href="https://supuneko1-taipingu-epw6e.puratya.com" target="_blank">⌨️ タイピング「遊び場」</a>
+</div>
+</div>
+</section>
+
+<main>
+<section class="section" id="profile"><p class="label">PROFILE</p><h2>👤 プロフィール</h2>
+<div class="card"><h3>🐱 スプネコちゃん</h3><p>スプネコちゃん公式サイト。ゲームや配信を中心に活動中！</p>
+<div class="stats"><div><b>🐱💜</b><small>ファンマーク</small></div><div><b>スプにゃんず</b><small>ファンネーム</small></div></div></div></section>
+
+<section class="section" id="sns"><p class="label">SOCIAL</p><h2>🔗 SNS・リンク</h2>
+<div class="grid">
+<a class="card link" href="https://www.youtube.com/@supuneko1" target="_blank">📺 YouTube <small>メインチャンネル</small></a>
+<a class="card link" href="https://www.youtube.com/channel/UCZXePAmMg0QTEzxi6BVQQiw" target="_blank">🎬 YouTube <small>サブチャンネル</small></a>
+<a class="card link" href="https://x.com/supunekotyan" target="_blank">𝕏 X <small>@supunekotyan</small></a>
+<a class="card link" href="https://www.tiktok.com/@supuneko01" target="_blank">🎵 TikTok <small>@supuneko01</small></a>
+<a class="card link" href="https://discord.com/invite/3VG2eKqQCF" target="_blank">💬 Discord <small>コミュニティ</small></a>
+<a class="card link" href="https://marshmallow-qa.com/1fpdaav1rkhsvku" target="_blank">🍬 マシュマロ <small>質問を送る</small></a>
+</div></section>
+
+<section class="section"><p class="label">TAGS</p><h2>🏷️ タグ一覧</h2>
+<div class="card tags">総合：#スプネコちゃん<br>配信：#スプネコ配信中<br>ファンアート：#スプネコあーと<br>切り抜き：#スプネコ切り抜き<br>感想：#スプネコ感想<br>エゴサ：#スプネコみて</div></section>
+
+<section class="section" id="game"><p class="label">MINI GAME</p><h2>🎮 ミニゲーム</h2>
+<div class="card"><h3>💎 ステータス</h3><p>🪙 コイン：<b id="coins">0</b>　💎 ダイヤ：<b id="gems">100</b></p></div>
+<div class="card"><div class="buttons">
+<button class="btn play" onclick="catGame()">🐱 猫キャッチ</button>
+<button class="btn play" onclick="coinGame()">🪙 コイン集め</button>
+<button class="btn play" onclick="gacha()">🎰 ガチャ</button>
+<button class="btn play" onclick="fishing()">🐟 釣り</button>
+</div><h3 id="title">ゲームを選んでね</h3><p id="text"></p><div id="area"></div></div>
+<div class="card"><h3>🎁 プレゼントコード</h3><input id="code" placeholder="コード"><button class="btn ms" onclick="redeem()">交換</button></div>
+</section>
+
+<section class="section" id="book"><p class="label">COLLECTION</p><h2>📖 図鑑</h2><div class="card" id="collection">まだ何もありません。ゲームで集めよう！</div></section>
+</main>
+
+<a class="popup" id="popup" href="https://www.youtube.com/@supuneko1" target="_blank">🔔 チャンネル登録してね！</a>
+<footer>🐱 スプネコちゃん<br><small>© 2026 Supuneko-chan</small></footer>
+<script src="script.js"></script>
+</body></html>
